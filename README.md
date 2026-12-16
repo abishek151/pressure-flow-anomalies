@@ -2,8 +2,7 @@
 
 Code and example data for the paper:
 
-> Shrestha, A., Strømsvik, H., Haugsand, M.H., Holmøy, K.H. Evaluating stepwise stop criteria in pre-excavation
-> grouting using pressure–flow anomalies and the GIN limits at the Fornebu Metro Line, Oslo.
+> Shrestha, A., Strømsvik, H., Haugsand, M.H., Holmøy, K.H. Grouting behaviour under stepwise pressure–volume stop criteria: pressure–flow anomalies, grout take and GIN limits at the Fornebu Metro Line, Oslo.
 > Manuscript submitted for publication.
 
 The code detects pressure–flow anomalies (Patterns I, II and III) and sustained high grout acceptance in grouting
